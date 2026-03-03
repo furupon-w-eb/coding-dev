@@ -1,0 +1,20 @@
+@use '../foundation/base';
+@use '../mixin/mixin' as *;
+
+.title-lv1 {
+  @include rem(26);
+color: var(--f-base);
+font-weight: bold;
+@include max('md'){
+  @include rem(20);
+}
+}
+
+.title-lv2{
+@include rem(20);
+color: var(--f-base);
+font-weight: bold;
+@include max('md'){
+  @include rem(18);
+}
+}

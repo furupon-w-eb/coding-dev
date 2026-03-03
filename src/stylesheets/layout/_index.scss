@@ -1,0 +1,10 @@
+@use '../foundation/base';
+@use '../mixin/mixin' as *;
+
+.container{
+    max-width:var(--cont-width);
+    margin: 0 auto;
+    @include max('md'){
+        max-width: var(--cont-width-sp);
+    }
+}

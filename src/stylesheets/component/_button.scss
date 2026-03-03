@@ -1,0 +1,20 @@
+@use '../foundation/base';
+@use '../mixin/mixin' as *;
+
+.btn {
+background-color: var(--bg-black);
+color: var(--f-white);
+border-radius: 100px;
+width: 100%;
+text-align: center;
+@include rem(16);
+}
+
+.btn--white {
+background-color: var(--bg-white);
+color: var(--f-base);
+border-radius: 100px;
+width: 100%;
+text-align: center;
+@include rem(16);
+}

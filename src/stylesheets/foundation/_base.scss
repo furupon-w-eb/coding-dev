@@ -1,0 +1,47 @@
+:root{
+    // 余白
+--pad-t:100px;
+--pad-l:100px;
+--pad-r:100px;
+--pad-b:100px;
+--pad-all:100px 100px 100px 100px;
+}
+:root{
+
+    // color
+    --bg-p:#c5ab5f;
+    --bg-p-light:rgb(197,171,95,0.1);
+    --bg-white:#fff;
+    --bg-gray:#d1d1d1;
+    --bg-gold:#aca56c;
+    --bg-orange:#d0a85e;
+    --bg-blue:#6c9dac;
+    --bg-pink:#ac6ca0;
+    --bg-green:#6cac78;
+    --bg-black:#000;
+}
+:root{
+
+    // border
+    --border-gray:#ddd;
+    --border-p:#c5ab5f;
+    --border-white:#fff;
+}
+:root{
+
+    // font
+    --f-base:#000;
+    --f-white:#fff;
+    --f-gray:#666;
+    --font-family-base:"Noto Sans JP", sans-serif;
+}
+:root{
+    //width
+    --cont-width:1080px;
+    --cont-width-sp:760px;
+
+}
+
+html,body{
+    font-family: var(--font-family-base);
+}

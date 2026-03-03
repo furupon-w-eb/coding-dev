@@ -1,0 +1,44 @@
+@use '../foundation/base';
+@use '../mixin/mixin' as *;
+
+
+.cat-html{
+    background-color: var(--bg-gold);
+    color: var(--f-white);
+    @include rem(12);
+    font-weight: bold;
+    padding: 6px 16px;
+    border-radius: 100px;
+}
+.cat-java{
+    background-color: var(--bg-green);
+    color: var(--f-white);
+    @include rem(12);
+    font-weight: bold;
+    padding: 6px 16px;
+    border-radius: 100px;
+}
+.cat-web{
+    background-color: var(--bg-pink);
+    color: var(--f-white);
+    @include rem(12);
+    font-weight: bold;
+    padding: 6px 16px;
+    border-radius: 100px;
+}
+.cat-design{
+    background-color: var(--bg-orange);
+    color: var(--f-white);
+    @include rem(12);
+    font-weight: bold;
+    padding: 6px 16px;
+    border-radius: 100px;
+}
+.cat-wp{
+    background-color: var(--bg-blue);
+    color: var(--f-white);
+    @include rem(12);
+    font-weight: bold;
+    padding: 6px 16px;
+    border-radius: 100px;
+}

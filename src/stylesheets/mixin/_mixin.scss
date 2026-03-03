@@ -1,0 +1,36 @@
+@use "sass:map";
+@use "../foundation/breakpoint" as *;
+@use "sass:math";
+//mixinを定義（初期値はmd）
+@mixin max($size) {
+  @if map.has-key($breakpoints, $size) {
+    @media (width < map.get($breakpoints, $size)) {
+      @content;
+    }
+  } @else {
+    @error "No breakpoint found for `#{$size}`.";
+  }
+}
+// 呼び出し方
+// @use "../mixin/media" as *;
+
+// .title-lv1 {
+//   font-size: 26px;
+
+//   @include max(md) {
+//     font-size: 20px;
+//   }
+// }
+
+
+// フォントサイズ
+@mixin rem($size) {
+  font-size: #{$size}px;
+  font-size: #{math.div($size, 16)}rem;
+}
+// 呼び出し
+//   @use "../mixin/mixin" as *;
+
+// .title {
+//   @include rem(26);
+// }
